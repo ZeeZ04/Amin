@@ -1,5 +1,9 @@
 # Handoff: where Amin stands (2026-11-01)
 
+> **Frozen on 2026-11-23.** The owner paused Amin as an assistant app. Nothing is deleted.
+> Its useful parts (the edge-2 model, the training recipe, the data verdicts and the paired gate, ADR-012)
+> will seed a separate, model-only repo that Oculyst and later projects call. Open PRs #29 and #30 are left as they are.
+
 Start new work from this page. The detail lives in README, ROADMAP, EXPERIMENTS and docs/team.
 
 ## Direction, decided 2026-11-01
